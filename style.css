@@ -176,6 +176,16 @@ footer{background:var(--band);color:#d9cdef;padding:28px 0;font-size:14px;text-a
 .case .stretch::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .cq{margin:12px 0 0;padding:10px 14px;border-left:4px solid var(--deco);background:var(--lav);border-radius:0 12px 12px 0;font-family:'Gowun Batang',serif;font-weight:700;color:var(--deep);line-height:1.6}
 .cq span{display:block;margin-top:4px;font-family:inherit;font-weight:400;font-size:14px;color:var(--soft)}
+.hero2{padding:28px 0 40px}
+.hero2 .banner img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 14px 34px rgb(59 34 104/.18)}
+.hero2 .wrap.banner{display:block}
+.hero2 .wrap.herobar{display:flex}
+.herobar{display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between;margin-top:26px}
+.herobar>div:first-child{flex:1 1 420px}
+.herobar .lead{margin:12px 0 8px}
+.herobar .btns{margin:0}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:600px){.hero2{padding:14px 0 28px}.hero2 .banner{padding:0 10px}.hero2 .banner img{border-radius:14px}}
 .clinks .more{display:inline-flex;align-items:center;min-height:44px;margin:0}
 .clinks{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:8px}
 .snsl{position:relative;z-index:2;display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
