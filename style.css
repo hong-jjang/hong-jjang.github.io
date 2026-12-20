@@ -139,9 +139,10 @@ footer{background:var(--band);color:#d9cdef;padding:28px 0;font-size:14px;text-a
 @media(max-width:900px){
  .menu-btn{display:inline-flex;align-items:center}
  header .wrap{flex-wrap:wrap}
- nav{display:none;width:100%;flex-direction:column;gap:0;padding:6px 0 12px;overflow:visible}
- nav.open{display:flex}
- nav a{padding:12px 8px;border-bottom:1px solid var(--line);font-size:17px}
+ nav{display:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 0 16px;overflow:visible;border-top:1px solid var(--line);margin-top:10px}
+ nav.open{display:grid}
+ nav a{display:flex;align-items:center;min-height:52px;padding:10px 16px;border:1px solid var(--lilac,#c8b6e8);border-radius:14px;background:var(--lav);color:var(--deep);font-size:17px;font-weight:700;text-decoration:none}
+ nav a:first-child{background:var(--deep);color:#fff;border-color:var(--deep)}
 }
 .disabled{opacity:.75;cursor:not-allowed}
 .faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 20px;margin-bottom:12px}
@@ -175,6 +176,14 @@ footer{background:var(--band);color:#d9cdef;padding:28px 0;font-size:14px;text-a
 .case.lnk2:hover{box-shadow:0 10px 24px rgb(59 34 104/.14)}
 .case .stretch::after{content:"";position:absolute;inset:0;border-radius:inherit}
 .cq{margin:12px 0 0;padding:10px 14px;border-left:4px solid var(--deco);background:var(--lav);border-radius:0 12px 12px 0;font-family:'Gowun Batang',serif;font-weight:700;color:var(--deep);line-height:1.6}
+.ph2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:28px}
+.ph2>div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px}
+.ph2 h3{margin:0 0 14px;color:var(--deep);font-size:21px}
+.flow{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none;counter-reset:f}
+.flow li{counter-increment:f;background:var(--lav);color:var(--deep);border-radius:999px;padding:8px 14px;font-weight:700;font-size:16px}
+.flow li::before{content:counter(f) ". ";color:var(--acc)}
+.flow li small{font-weight:400;color:var(--soft);margin-left:4px}
+@media(max-width:800px){.ph2{grid-template-columns:minmax(0,1fr)}}
 .cq span{display:block;margin-top:4px;font-family:inherit;font-weight:400;font-size:14px;color:var(--soft)}
 .hero2{padding:28px 0 40px}
 .hero2 .banner img{display:block;width:100%;height:auto;border-radius:24px;box-shadow:0 14px 34px rgb(59 34 104/.18)}
