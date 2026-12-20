@@ -171,6 +171,13 @@ footer{background:var(--band);color:#d9cdef;padding:28px 0;font-size:14px;text-a
 @media(max-width:600px){.aphoto{grid-template-columns:minmax(0,1fr)}.aphoto img{max-width:200px}}
 .cbtn{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:600px){.cbtn{grid-template-columns:minmax(0,1fr)}}
+.case.lnk2{position:relative;display:grid}
+.case.lnk2:hover{box-shadow:0 10px 24px rgb(59 34 104/.14)}
+.case .stretch::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.clinks .more{display:inline-flex;align-items:center;min-height:44px;margin:0}
+.clinks{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;margin-top:8px}
+.snsl{position:relative;z-index:2;display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc);text-decoration:underline;text-underline-offset:3px}
+.snsl:focus-visible,.case .stretch:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
 
 .doors{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
 .door{display:grid;grid-template-columns:96px minmax(0,1fr);gap:20px;align-items:center;border-radius:24px;padding:28px;text-decoration:none;min-height:180px}
