@@ -24,7 +24,7 @@
 
 ## 준비 중 (아직 실적 없음)
 - [창의융합 그림책](https://hong-jjang.github.io/pages/five-senses.html): 그림책에 음악·미술·AI 활동을 엮는 수업
-- [온결북](https://hong-jjang.github.io/pages/ongyeol-book.html): 배리어프리 AI 그림책 시리즈
+- [온결북](https://hong-jjang.github.io/pages/ongyeol-book.html): 포항 바다를 배경으로 한 배리어프리 AI 그림책 시리즈. 2026.11.28~12.13 「메탈릭 피버: 금속 너머의 실험」(포항 동빈문화창고 1969) 꿈틀로 브랜딩 통합 워크숍 참여작가(1차 아이디어)로 1권 시안 전시
 - [AI 진로 그림책](https://hong-jjang.github.io/pages/career-book.html): 그림책으로 떠올리는 진로 프로그램
 
 ## 채널
